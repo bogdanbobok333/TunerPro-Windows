@@ -1,0 +1,18 @@
+{
+  "_comment": "Значения копируются из Partner Center: страница продукта -> Идентификационные данные продукта. MSIX отклонят, если они разойдутся хоть на один знак.",
+
+  "_storeId": "Код продукта в Store. Его же вписать в SELF_PRODUCT_ID в MoreApps.kt и в ownProductId задачи refreshMoreApps.",
+  "storeId": "9P2VZSF4KLL5",
+
+  "_identityName": "Package/Identity/@Name — появится после резервирования имени.",
+  "identityName": "BohdanBobok.TunerProGuitarTuner",
+
+  "_publisher": "Package/Identity/@Publisher, одинаков для всех приложений издателя.",
+  "publisher": "CN=759DE271-0259-4999-AF9D-9E0FC7AC3660",
+
+  "_publisherDisplayName": "Package/Properties/PublisherDisplayName",
+  "publisherDisplayName": "Bohdan Bobok",
+
+  "_version": "Четыре числа; для Store последнее обязано быть 0. Каждый новый пакет — +1 к третьему числу, одновременно с appVersion в app/build.gradle.kts.",
+  "version": "1.0.1.0"
+}

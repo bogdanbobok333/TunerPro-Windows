@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Шаблон. make-msix.ps1 подставляет значения __PLACEHOLDER__ из msix-identity.json,
+     которые обязаны совпадать с тем, что Partner Center показывает в разделе
+     «Идентификационные данные продукта». Разойдутся хоть на один знак — пакет отклонят. -->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity
+    Name="__IDENTITY_NAME__"
+    Publisher="__PUBLISHER__"
+    Version="__VERSION__"
+    ProcessorArchitecture="x64" />
+
+  <Properties>
+    <!-- Должно совпадать с именем, зарезервированным в Partner Center,
+         иначе пакет отклоняют при загрузке. -->
+    <DisplayName>Tuner Pro: Guitar Tuner</DisplayName>
+    <PublisherDisplayName>__PUBLISHER_DISPLAY_NAME__</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+    <Description>Chromatic tuner for guitar and bass with metronome</Description>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <!-- Только языки, для которых написано описание в Store: каждый объявленный язык
+       Partner Center требует отдельной карточки. На интерфейс это не влияет —
+       все 20 языков лежат внутри приложения и переключаются в его настройках. -->
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="ru-RU" />
+  </Resources>
+
+  <Applications>
+    <Application Id="TunerPro" Executable="TunerPro.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="Tuner Pro: Guitar Tuner"
+        Description="Chromatic tuner for guitar and bass with metronome"
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile
+          Square71x71Logo="Assets\Square71x71Logo.png"
+          Square310x310Logo="Assets\Square310x310Logo.png"
+          Wide310x150Logo="Assets\Wide310x150Logo.png" />
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#121212" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- Обычное настольное приложение внутри MSIX. Для Store это разрешено. -->
+    <rescap:Capability Name="runFullTrust" />
+    <!-- Из сети берётся только список «Наши приложения». Вместе с микрофоном это
+         значит, что Partner Center потребует политику конфиденциальности. -->
+    <Capability Name="internetClient" />
+    <!-- Тюнер слушает инструмент; звук обрабатывается только на этом компьютере. -->
+    <DeviceCapability Name="microphone" />
+  </Capabilities>
+</Package>

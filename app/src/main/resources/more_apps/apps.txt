@@ -1,0 +1,21 @@
+# Приложения издателя в Microsoft Store: ключ|название|иконка|ProductId|подпись.
+# Файл пишет задача refreshMoreApps; приложение само обновляет список раз в сутки.
+
+9mw48t0xd1pz|Calculator Pro — Scientific|https://store-images.s-microsoft.com/image/apps.817.13846631550775504.e6fd2997-8be4-4486-a8e2-ce27662bc71c.c1b3ee8e-a41c-40e7-a569-8f12e723ec82|9MW48T0XD1PZ|
+9nj6nxvr0t60|My Family Tree: Genealogy Book|https://store-images.s-microsoft.com/image/apps.2064.13686614791642287.549019d8-988c-49cb-a5f5-d548334466f4.894ce3ec-9a25-4c64-a7bb-059a2c6f04b2|9NJ6NXVR0T60|
+9nw6n2qwns1k|Archive Pro|https://store-images.s-microsoft.com/image/apps.50698.14455043716999736.e8038a63-f5fb-4684-a8d1-ec8662fce144.45c8455d-8a71-4954-a85b-1b5374389f48|9NW6N2QWNS1K|
+9pns6pzd66zt|Darts Mania|https://store-images.s-microsoft.com/image/apps.349.14338194017567648.db9e9642-22d5-41eb-a3b7-701d0d1edf60.29ea0730-3ac5-4208-83d8-c72a8f25a1ac|9PNS6PZD66ZT|
+9nx4m09wbzth|My Tarot|https://store-images.s-microsoft.com/image/apps.65407.14436695478754774.8ea8853b-5dfd-4154-bc0e-a8ec68e2fdb1.8d9da036-13a1-4b42-8eba-dae2ef83c8e9|9NX4M09WBZTH|
+9nhhgbflwn7c|Vocal Lessons|https://store-images.s-microsoft.com/image/apps.34300.13625531208991154.528dc116-22d1-42ba-b290-0b93081f5994.2b0b0759-0fb0-4f62-adc8-6d5fb1de29c8|9NHHGBFLWN7C|
+9nd353kkrpb1|AstroLight Daily|https://store-images.s-microsoft.com/image/apps.60597.13552226981863326.9bad9759-e325-4142-82b9-59ff2b84027d.af557d98-7512-4dc3-a380-85f0a2f00de9|9ND353KKRPB1|
+9mt8jvm9fz09|Audio Converter and Cutter|https://store-images.s-microsoft.com/image/apps.18621.13817226334540962.6113d775-0fc5-45f5-bf6e-f4685e35d190.a862772c-5166-415d-94fb-4a60fdfdbc7b|9MT8JVM9FZ09|
+9n72z0s8t8gz|MyOffice PRO+PDF|https://store-images.s-microsoft.com/image/apps.213.14006741138491646.0b85db88-ecb3-484f-9d49-a9785a01e0bd.55be79f3-0d82-4f5f-b307-75ec14b44c91|9N72Z0S8T8GZ|
+9p6cnhkk82gn|Ultimate Billiards|https://store-images.s-microsoft.com/image/apps.29414.14626691179955031.3de5e68f-c2fd-4f18-a169-adc19c75f881.fc3ed203-60dc-449c-985b-6f52f515e97b|9P6CNHKK82GN|
+9nggsd1dt533|Guitar Guide Pro|https://store-images.s-microsoft.com/image/apps.4931.13650356653776686.bf379fbf-8f68-40d4-9a71-be8714ebdb08.ff78939d-eba3-423c-853f-cc19e2cc7c09|9NGGSD1DT533|
+9nftpwh927nd|AstroLight Pro|https://store-images.s-microsoft.com/image/apps.46321.13592199974577287.bd9147ca-e4d8-4910-ada8-5ec1d3ebd6f6.e35f07fe-d434-456b-8e97-bd7eeb55d4be|9NFTPWH927ND|
+9nzcqjr8h1d1|BookMaster Pro|https://store-images.s-microsoft.com/image/apps.49380.14478520231587314.6ffc981e-5f15-4c56-a92a-6356df970efd.dc602ca1-4468-4dbd-ac24-50b33ed52c1f|9NZCQJR8H1D1|
+9mvj0cvzwtkm|Chess Pro 3D|https://store-images.s-microsoft.com/image/apps.13201.13858693529786250.31b0ed92-8520-4793-b35d-6996cdf09739.2e96a920-7ed6-4dc4-bf32-169060489fda|9MVJ0CVZWTKM|
+9mz1zzs0762x|Chronocarta|https://store-images.s-microsoft.com/image/apps.45296.13883261960764703.f3c14fb0-d669-4d38-86e8-a361b1d99dba.3bb0930b-9b3f-45da-9e7a-06e297dc7f46|9MZ1ZZS0762X|
+9nhjmqmk7djp|Mahjong Solitaire: Zen Quest|https://store-images.s-microsoft.com/image/apps.44973.13629464163287162.41362ecc-3e40-4c7d-83d0-62fa532d2cdd.fa25b98e-8e39-4979-b1f4-b7571d470ca3|9NHJMQMK7DJP|
+9n8nwx0d0vjn|NotesPro|https://store-images.s-microsoft.com/image/apps.42344.14045915738992379.657a458f-a0be-4bbf-8ee4-9bd360d7b7b1.a3290d35-e945-4de0-a543-0e01f681d8f2|9N8NWX0D0VJN|
+9p0tmwf40n8t|OmniConverter|https://store-images.s-microsoft.com/image/apps.10231.14520112617680734.c4e8f3ba-1852-4033-aff6-ad0c63fd7860.6e298d92-3bdb-4b84-ac6a-f20f893d1fab|9P0TMWF40N8T|
