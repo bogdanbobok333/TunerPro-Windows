@@ -37,6 +37,8 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -2188,9 +2190,47 @@ fun SettingsDialog(
                         contentColor = Color.Black)) {
                     Text(strings.done, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 }
+                // Код открыт под GPL-3.0 (из-за TarsosDSP) — ссылка обязана быть на виду.
+                val uriHandler = LocalUriHandler.current
+                Spacer(Modifier.height(10.dp))
+                Text("${sourceCodeLabel(appLanguage)} · GPL-3.0", fontSize = 12.sp, color = colors.accent,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(6.dp))
+                        .clickable { runCatching { uriHandler.openUri(SOURCE_CODE_URL) } }
+                        .padding(vertical = 6.dp))
             }
         }
     }
+}
+
+/**
+ * Адрес открытого исходного кода. Приложение использует TarsosDSP (GPL-3.0), поэтому
+ * код всего приложения открыт под той же лицензией, а ссылка видна в настройках.
+ */
+const val SOURCE_CODE_URL = "https://github.com/bogdanbobok333/TunerPro-Windows/tree/main/android"
+
+/** Подпись ссылки на исходный код в настройках. */
+fun sourceCodeLabel(lang: AppLanguage): String = when (lang) {
+    AppLanguage.RU -> "Исходный код"
+    AppLanguage.EN -> "Source code"
+    AppLanguage.UK -> "Вихідний код"
+    AppLanguage.DE -> "Quellcode"
+    AppLanguage.FR -> "Code source"
+    AppLanguage.ES -> "Código fuente"
+    AppLanguage.PT -> "Código-fonte"
+    AppLanguage.PL -> "Kod źródłowy"
+    AppLanguage.CS -> "Zdrojový kód"
+    AppLanguage.AR -> "الشيفرة المصدرية"
+    AppLanguage.ZH -> "源代码"
+    AppLanguage.JA -> "ソースコード"
+    AppLanguage.IT -> "Codice sorgente"
+    AppLanguage.EL -> "Πηγαίος κώδικας"
+    AppLanguage.NO -> "Kildekode"
+    AppLanguage.SV -> "Källkod"
+    AppLanguage.RO -> "Cod sursă"
+    AppLanguage.HI -> "सोर्स कोड"
+    AppLanguage.TR -> "Kaynak kodu"
+    AppLanguage.ID -> "Kode sumber"
 }
 
 // ───────────────────────────────────────────────
